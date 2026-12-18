@@ -140,3 +140,15 @@ figcaption b { color: var(--ink); font-weight: 600; }
 .mine img { width: 100%; height: auto; }
 
 figcaption .note { display: block; margin-top: 6px; color: var(--ink); font-style: italic; }
+
+/* Heritage Notebook */
+.h-jump { display: flex; flex-wrap: wrap; gap: 8px 18px; font-family: var(--ui); font-size: 15px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); padding: 14px 0; margin: 0 0 8px; }
+.h-theme { margin-top: 56px; }
+.h-theme > h2 { margin-top: 0; }
+.h-entry { border-top: 1px solid var(--rule); padding: 36px 0 12px; max-width: 980px; }
+.h-entry h3 { margin: 0 0 18px; }
+.h-entry p { max-width: var(--read); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 0 0 26px; }
+.pair img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--paper-2); }
+.pair .era { display: block; font-family: var(--ui); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-bottom: 2px; }
+@media (max-width: 860px) { .pair { grid-template-columns: 1fr; gap: 18px; } }
