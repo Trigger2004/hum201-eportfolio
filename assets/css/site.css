@@ -152,5 +152,8 @@ figcaption .note { display: block; margin-top: 6px; color: var(--ink); font-styl
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 0 0 26px; }
 .pair figure { margin: 0; min-width: 0; }
 .pair img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--paper-2); }
+.pair .crop { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper-2); }
+.pair .crop img { position: absolute; max-width: none; width: auto; aspect-ratio: auto; object-fit: fill; background: none; }
+.pair img.contain { object-fit: contain; padding: 8%; box-sizing: border-box; }
 .pair .era { display: block; font-family: var(--ui); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-bottom: 2px; }
 @media (max-width: 860px) { .pair { grid-template-columns: 1fr; gap: 18px; } }
